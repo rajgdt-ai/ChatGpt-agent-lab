@@ -24,7 +24,7 @@ Active
 ## Development Log
 - Initial agent documentation created.
 
-- ## Custom Plugins
+## Custom Plugins
 
 ### Automotive Competitor Innovation Intelligence Specialist
 
